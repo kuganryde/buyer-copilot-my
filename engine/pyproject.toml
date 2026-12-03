@@ -7,7 +7,7 @@ dependencies = [
   "fastapi==0.162.5",
   "starlette==1.10.0",
   "pydantic==2.14.3",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "uvicorn==0.54.0",
   "psycopg[binary]==3.3.8",
   "psycopg-pool==3.3.3",
