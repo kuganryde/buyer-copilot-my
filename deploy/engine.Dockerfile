@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Pin the base image by digest in production (Dependabot/Renovate keeps it fresh).
-FROM python:3.13-slim AS base
+FROM python:3.15-slim AS base
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 PIP_DISABLE_PIP_VERSION_CHECK=1
 WORKDIR /app
 # Single source of pins (same file CI audits).
