@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Malaysia no-agent property buyer co-pilot: deterministic cost engine, guardrails, HITL state machine"
 requires-python = ">=3.11"
 dependencies = [
-  "fastapi==0.162.5",
+  "fastapi==0.165.0",
   "starlette==1.10.0",
   "pydantic==2.14.3",
   "httpx==0.28.1",
