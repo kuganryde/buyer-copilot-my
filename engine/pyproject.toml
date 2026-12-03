@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest==9.2.0", "pytest-cov==6.1.1", "ruff==0.17.6", "bandit==1.9.4", "pip-audit==2.9.0"]
+dev = ["pytest==9.2.0", "pytest-cov==6.1.1", "ruff==0.17.6", "bandit==1.9.4", "pip-audit==2.10.1"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
